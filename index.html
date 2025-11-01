@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Areum By Lim - Natural K-Beauty Cosmetics</title>
+    <meta name="description" content="Areum By Lim offers premium K-Beauty skincare products with natural ingredients for healthy, radiant skin.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <a href="index.html">Areum By Lim</a>
+                </div>
+                
+                <nav class="nav">
+                    <ul class="nav-menu">
+                        <li><a href="#products">PRODUCT</a>
+                            <ul class="submenu">
+                                <li><a href="#products">ALL</a></li>
+                                <li><a href="#products">Eye Cream</a></li>
+                                <li><a href="#products">Moisturizer</a></li>
+                                <li><a href="#products">Set</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#brand">BRAND</a></li>
+                        <li><a href="#review">REVIEW</a></li>
+                        <li><a href="#community">COMMUNITY</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="language-switcher" id="languageSwitcher">
+                        <span class="current-lang">한국어</span>
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                            <path d="M2 4L6 8L10 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="language-menu" id="languageMenu">
+                        <a href="#" data-lang="ko">한국어</a>
+                        <a href="#" data-lang="en">English</a>
+                        <a href="#" data-lang="zh">中文</a>
+                        <a href="#" data-lang="ja">日本語</a>
+                    </div>
+                    <button class="search-btn" id="searchBtn">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M13 13L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <button class="cart-btn" id="cartBtn">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 5H15L14 12H6L5 5ZM5 5L4 2H2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="8" cy="15" r="1" fill="currentColor"/>
+                            <circle cx="13" cy="15" r="1" fill="currentColor"/>
+                        </svg>
+                    </button>
+                    <button class="menu-toggle" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Visual / Hero Section -->
+    <section class="hero">
+        <div class="swiper hero-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="hero-slide" style="background-image: url('https://ecimg.cafe24img.com/pg1404b26698581034/areumbylim/web/upload/category/shop1_23_top_215927.jpg');">
+                        <div class="hero-content" data-aos="fade-up">
+                            <h1 class="hero-title" data-i18n="hero.title">Natural Cosmetic<br>Organic Premium,<br>Areum By Lim</h1>
+                            <p class="hero-subtitle" data-i18n="hero.subtitle">Organic premium ingredients crafted into natural cosmetics</p>
+                            <a href="#products" class="btn btn-primary" data-i18n="hero.cta">VIEW PRODUCTS</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- Brand Story Section -->
+    <section class="brand-story" id="brand">
+        <div class="container">
+            <div class="brand-content" data-aos="fade-up">
+                <h2 class="section-title" data-i18n="brand.title">Brand Story</h2>
+                <div class="brand-text">
+                    <p class="brand-intro" data-i18n="brand.intro">자연에서 순수함을 찾는 아름바이림입니다.</p>
+                    <p data-i18n="brand.text1">나이가 들수록 우리의 피부는 화학성분을 거부합니다.<br>
+                    자연성분은 피부의 자극을 줄이고 순수한 피부를 만들수 있습니다.</p>
+                    <p data-i18n="brand.text2">인위적이지 않던 어린아이의 피부처럼<br>
+                    아름바이림과 함께 순수했던 시절로 돌아가기를 바랍니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title" data-i18n="products.title">PRODUCT</h2>
+                <div class="product-filter">
+                    <button class="filter-btn active" data-filter="all" data-i18n="products.filter.all">ALL</button>
+                    <button class="filter-btn" data-filter="eye-cream" data-i18n="products.filter.eyeCream">Eye Cream</button>
+                    <button class="filter-btn" data-filter="moisturizer" data-i18n="products.filter.moisturizer">Moisturizer</button>
+                    <button class="filter-btn" data-filter="set" data-i18n="products.filter.set">Set</button>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1: 킵아이크림 + 킵보습크림 세트 -->
+                <div class="product-card" data-category="set" data-aos="fade-up" data-aos-delay="0">
+                    <div class="product-image">
+                        <a href="#">
+                            <img src="https://ecimg.cafe24img.com/pg1404b26698581034/areumbylim/web/product/medium/20241106/a174c499464ff148ee3e4a41e318a693.png" alt="아름바이림 킵아이크림 17g, 킵보습크림 50g">
+                            <div class="product-overlay">
+                                <button class="btn-view" data-i18n="products.view">VIEW MORE</button>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">아름바이림 킵아이크림 17g, 킵보습크림 50g</h3>
+                        <p class="product-name-en">Areum By Lim Keep Eye Cream 17g, Keep Moisturizer 50g</p>
+                        <div class="product-price">
+                            <span class="price-original">39,200원</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: 킵아이크림 -->
+                <div class="product-card" data-category="eye-cream" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-image">
+                        <a href="#">
+                            <img src="https://ecimg.cafe24img.com/pg1404b26698581034/areumbylim/web/product/medium/20241106/ccddefefc4170e0721ffcf3f90b4386d.png" alt="아름바이림 킵아이크림 17g">
+                            <div class="product-overlay">
+                                <button class="btn-view" data-i18n="products.view">VIEW MORE</button>
+                            </div>
+                            <div class="product-badge soldout" data-i18n="products.soldout">품절</div>
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">아름바이림 킵아이크림 17g</h3>
+                        <p class="product-name-en">Areum By Lim Keep Eye Cream 17g</p>
+                        <div class="product-price">
+                            <span class="price-original">22,500원</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: 보습크림 -->
+                <div class="product-card" data-category="moisturizer" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-image">
+                        <a href="#">
+                            <img src="https://ecimg.cafe24img.com/pg1404b26698581034/areumbylim/web/product/medium/20241106/d4656c5533130a6691a4c72801741eb2.png" alt="아름바이림 보습크림 50g">
+                            <div class="product-overlay">
+                                <button class="btn-view" data-i18n="products.view">VIEW MORE</button>
+                            </div>
+                            <div class="product-badge soldout" data-i18n="products.soldout">품절</div>
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">아름바이림 보습크림 50g</h3>
+                        <p class="product-name-en">Areum By Lim Moisturizer 50g</p>
+                        <div class="product-price">
+                            <span class="price-original">21,600원</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 class="footer-title" data-i18n="footer.about.title">About Areum By Lim</h4>
+                    <p data-i18n="footer.about.text">Premium K-Beauty skincare with natural ingredients for healthy, radiant skin.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title" data-i18n="footer.contact.title">Contact</h4>
+                    <p data-i18n="footer.contact.email">Email: info@areumbylim.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title" data-i18n="footer.follow.title">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Areum By Lim. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
